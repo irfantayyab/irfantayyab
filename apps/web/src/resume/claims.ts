@@ -23,7 +23,7 @@ export const resume = {
     {
       title: "BS in Computer Science",
       organisation: "Virtual University of Pakistan",
-      dates: "Feb 2027",
+      dates: "",
     },
   ],
   experience: [
